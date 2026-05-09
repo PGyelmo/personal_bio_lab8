@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "496115284281",
+    "project_id": "phub2040-d9c4a",
+    "storage_bucket": "phub2040-d9c4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496115284281:android:1acafa7d00988d04a250e8",
+        "android_client_info": {
+          "package_name": "com.example.personal_bio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeR7fcJOSDMXv0l4m9o0ar0A9CNmwxH7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
